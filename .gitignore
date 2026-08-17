@@ -1,0 +1,9 @@
+# MATLAB / Simulink temporary and cache files
+slprj/
+*.slxc
+*.slx.bak
+*.asv
+*.mat
+test_sys.slx
+.DS_Store
+Thumbs.db
